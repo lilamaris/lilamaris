@@ -10,7 +10,7 @@
 
 </br>
 
-<samp>[blog](https://blog.lilamaris.kr) updated <!-- LATEST-POST:START -->2026-12-10<!-- LATEST-POST:END --></samp>&ensp;·&ensp;<samp>[articles](https://github.com/lilamaris/articles)</samp>&ensp;·&ensp;<samp>[dotfiles](https://github.com/lilamaris/dotfiles)</samp>&ensp;·&ensp;<samp>[mail](mailto:lilamaris.dev@gmail.com)</samp>
+<samp>[blog](https://blog.lilamaris.kr) updated <!-- LATEST-POST:START -->2026-12-12<!-- LATEST-POST:END --></samp>&ensp;·&ensp;<samp>[articles](https://github.com/lilamaris/articles)</samp>&ensp;·&ensp;<samp>[dotfiles](https://github.com/lilamaris/dotfiles)</samp>&ensp;·&ensp;<samp>[mail](mailto:lilamaris.dev@gmail.com)</samp>
 
 ---
 
